@@ -350,7 +350,8 @@ That leaves the eighth byte. In most packets it is `1c`, but every now and then
 it is `1d` or `0e` instead, and it never changes within a burst. It does not
 follow the pressure or the temperature, and so far none of my experiments have
 explained it, so for now it stays a mystery. One more value did show up when I
-let the air out of one of my tyres on purpose, and that is for the next post.
+let the air out of one of my tyres on purpose, and that is for the
+[next post][part-7].
 
 ## The full packet
 
@@ -368,8 +369,8 @@ were 0 in every packet*
 
 **Coming up in this series:**
 
-- The different modes of a sensor, and what happens when I let the air out of
-  my tyre
+- [The different modes of a sensor, and what happens when I let the air out of
+  my tyre][part-7]
 - Contributing my decoder to rtl_433
 - Building a surveillance lab in my glovebox to collect data on every drive
 - Why the sensor measures temperature
@@ -377,6 +378,7 @@ were 0 in every packet*
 
 Stay tuned.
 
+[part-7]: {% post_url 2026-11-19-tpms-sensor-modes %}
 [part-5]: {% post_url 2026-11-07-tpms-reverse-engineering %}
 [part-4-packet]: {% post_url 2026-11-06-tpms-fsk-packets %}#from-bits-to-bytes-inside-a-packet
 [my-car-packet]: /assets/images/tpms/tpms-my-car-packet.png

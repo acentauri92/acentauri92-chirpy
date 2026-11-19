@@ -11,3 +11,5 @@
   url: /posts/tpms-reverse-engineering/
 - title: "Reverse engineering my tyre sensors, part 2"
   url: /posts/tpms-pressure-temperature/
+- title: "The various modes of a tyre sensor"
+  url: /posts/tpms-sensor-modes/
