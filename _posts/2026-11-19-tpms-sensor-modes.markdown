@@ -221,7 +221,7 @@ sending a [pressure change alarm][lab-alarm]{:target="_blank" rel="noopener"}.
 
 **Coming up in this series:**
 
-- Contributing my decoder to rtl_433
+- [Contributing my decoder to rtl_433][part-8]
 - Building a surveillance lab in my glovebox to collect data on every drive
 - Why the sensor measures temperature
 - Doing all kinds of data analysis on the data collected
@@ -258,3 +258,4 @@ documents I found most helpful:
 [emergency-packet]: /assets/images/tpms/tpms-emergency-packet.png
 [fcc-15231]: https://www.law.cornell.edu/cfr/text/47/15.231
 [rouf]: https://www.usenix.org/legacy/event/sec10/tech/full_papers/Rouf.pdf
+[part-8]: {% post_url 2026-11-22-tpms-rtl433-contribution %}
